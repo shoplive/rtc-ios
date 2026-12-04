@@ -71,7 +71,6 @@
 #import <WebRTC/RTCPeerConnectionFactory+AudioLevel.h>
 #import <WebRTC/RTCPeerConnectionFactory+InputBytes.h>
 #import <WebRTC/RTCPeerConnectionFactory+InAppAudio.h>
-#import <WebRTC/RTCPeerConnectionFactory+BypassVoiceProcessing.h>
 #import <WebRTC/RTCPeerConnectionFactory.h>
 #import <WebRTC/RTCPeerConnectionFactoryOptions.h>
 #import <WebRTC/RTCRtcpParameters.h>
